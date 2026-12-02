@@ -24,7 +24,7 @@
 #
 # Built locally by tools/dev/ci-local.sh, tagged with this file's hash so a change
 # rebuilds it; never pushed.
-FROM --platform=linux/amd64 ubuntu:24.04@sha256:562111b88caa79c71391c0c4d3c2114a7d5c35915c20561fd893cb1e07929e6b AS amd64
+FROM --platform=linux/amd64 ubuntu:24.04@sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2 AS amd64
 
 FROM ghcr.io/catthehacker/ubuntu:act-24.04@sha256:bda4b004b4da28c033a5815cd11297f4235111983fe5e384234f9ef9df56ba97
 

@@ -26,7 +26,7 @@
 # rebuilds it; never pushed.
 FROM --platform=linux/amd64 ubuntu:24.04@sha256:562111b88caa79c71391c0c4d3c2114a7d5c35915c20561fd893cb1e07929e6b AS amd64
 
-FROM ghcr.io/catthehacker/ubuntu:act-24.04@sha256:bda4b004b4da28c033a5815cd11297f4235111983fe5e384234f9ef9df56ba97
+FROM ghcr.io/catthehacker/ubuntu:act-24.04@sha256:ec71379920ae661882910d95c58388fb595c0601291d7923a7da9269af9f1677
 
 ARG GH_VERSION=2.101.0
 ARG GH_SHA256_AMD64=9bca2d1c16825f109907a23307628a2f0698fbf99662b73a5cf0b020293072b8

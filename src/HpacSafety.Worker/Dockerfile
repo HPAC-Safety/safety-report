@@ -10,7 +10,7 @@
 # process doing a stream-copy remux (ADR-0094), never linked into the Worker.
 # The base is pinned by digest; Renovate moves the pin within the .NET major.
 # The major moves by hand, with global.json and the target framework (ADR-0120).
-FROM mcr.microsoft.com/dotnet/runtime:10.0@sha256:521b9fe16b7ddb58d74c6b8c2a9a5cce1c1b75cfa9a76a51086a88362a10f4d8
+FROM mcr.microsoft.com/dotnet/runtime:10.0@sha256:3060a8127b75c80630db14cd7387cab7edab7dd8f51468baf37e03f7aceda7f8
 
 RUN apt-get update \
 	&& apt-get install --yes --no-install-recommends ffmpeg \
